@@ -4,7 +4,7 @@ ARG DIGEST=8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 FROM debian:trixie-slim@sha256:${DIGEST}
 
 ENV RUBY_VERSION='4.0.10'
-ENV BUNDLER_VERSION='4.1.1'
+ENV BUNDLER_VERSION='4.1.2'
 
 # install debian updates
 RUN apt update && apt upgrade -y \
