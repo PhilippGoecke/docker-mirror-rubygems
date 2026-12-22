@@ -1,5 +1,5 @@
 # https://hub.docker.com/_/debian/tags?name=trixie-slim
-ARG DIGEST=8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+ARG DIGEST=f1952adcbdce8c2687d152ce5685ae0e541bdbd73963e8a255f8f629ebf71b23
 
 FROM debian:trixie-slim@sha256:${DIGEST}
 
